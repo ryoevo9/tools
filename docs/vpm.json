@@ -1,0 +1,31 @@
+{
+  "name": "ryoevo9 tools",
+  "id": "com.ryoevo9.vpm",
+  "author": "ryoevo9",
+  "url": "https://ryoevo9.github.io/tools/vpm.json",
+  "packages": {
+    "com.ryoevo9.sameview": {
+      "versions": {
+        "0.1.0": {
+          "name": "com.ryoevo9.sameview",
+          "displayName": "SameView",
+          "version": "0.1.0",
+          "unity": "2022.3",
+          "description": "Use the same viewport navigation in Unity and Blender. Pick Unity style or Blender style once; both apps follow. Editor only.",
+          "author": {
+            "name": "ryoevo9",
+            "url": "https://github.com/ryoevo9"
+          },
+          "license": "SEE LICENSE IN LICENSE.txt",
+          "url": "https://ryoevo9.github.io/tools/vpm/com.ryoevo9.sameview-0.1.0.zip",
+          "changelogUrl": "https://github.com/ryoevo9/tools/blob/main/CHANGELOG.md",
+          "vpmDependencies": {},
+          "legacyFolders": {
+            "Assets\\SameView": "43f8e46aaf2560d41b4dd35f05624ad6"
+          },
+          "zipSHA256": "9d8d630fffef4893e0504b54f52bd37c74b7b990cc162393e84c855c7976d47f"
+        }
+      }
+    }
+  }
+}

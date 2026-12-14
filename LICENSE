@@ -1,0 +1,7 @@
+This repository hosts distributions of multiple tools, each under its own license.
+
+Unity parts (shipped as compiled DLLs): proprietary. Copyright (c) 2026 ryoevo9.
+  All rights reserved. Licensed to the purchaser only; redistribution is NOT permitted.
+Blender parts (extensions): GPL-3.0-or-later; source is inside each extension zip.
+
+See the LICENSE.txt inside each distributed package for its full terms.

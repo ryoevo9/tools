@@ -1,0 +1,5 @@
+# Published to GitHub: only docs/. The build toolchain stays local (it holds local paths).
+ハブを作る.py
+tools.json
+__pycache__/
+*.pyc
