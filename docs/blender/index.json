@@ -7,7 +7,7 @@
       "id": "sameview",
       "name": "SameView",
       "tagline": "Same viewport navigation in Blender and Unity (or VRoid style)",
-      "version": "1.0.0",
+      "version": "0.1.0",
       "type": "add-on",
       "maintainer": "ryoevo9",
       "license": [
@@ -24,9 +24,9 @@
         "3D View",
         "User Interface"
       ],
-      "archive_url": "./sameview-1.0.0.zip",
-      "archive_size": 21002,
-      "archive_hash": "sha256:a42e72c17deb09f5ab07662cf73055ba9e70eb5e3d40d87b430c2e5cf4be0df1"
+      "archive_url": "./sameview-0.1.0.zip",
+      "archive_size": 21007,
+      "archive_hash": "sha256:96d69e2ca738b7ba4bb260eb65b7d0a0bd6921aaf1c0b180b5c522c2174d2826"
     }
   ]
 }
