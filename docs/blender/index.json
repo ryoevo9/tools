@@ -9,11 +9,14 @@
       "tagline": "Use the same viewport navigation in Blender and Unity",
       "version": "0.1.0",
       "type": "add-on",
-      "maintainer": "SameView",
+      "maintainer": "ryoevo9",
       "license": [
         "SPDX:GPL-3.0-or-later"
       ],
       "blender_version_min": "4.2.0",
+      "copyright": [
+        "2026 ryoevo9"
+      ],
       "permissions": {
         "files": "Reads and writes a small settings file shared with Unity"
       },
@@ -22,8 +25,8 @@
         "User Interface"
       ],
       "archive_url": "./sameview-0.1.0.zip",
-      "archive_size": 19106,
-      "archive_hash": "sha256:79da08adde781190c350bc9baf623c50c229c69e04d23ecf3d7477a42ff0e253"
+      "archive_size": 19152,
+      "archive_hash": "sha256:8ace7b15c1a71b7bb8adf20fe6962a194e7711f536a47fe258ea8f1d1b07f6b2"
     }
   ]
 }
