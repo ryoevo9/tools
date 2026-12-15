@@ -5,7 +5,7 @@ VRChat 制作のための道具の配布所。VCC と Blender に下の URL を�
 
 - VCC（Settings › Packages › Add Repository）
   `https://ryoevo9.github.io/tools/vpm.json`
-- Blender（プリファレンス › 機能拡張 › リポジトリ › リモートリポジトリを追加）
+- Blender（プリファレンス › エクステンション › リポジトリ › リモートリポジトリを追加）
   `https://ryoevo9.github.io/tools/blender/index.json`
 - 案内のページ：https://ryoevo9.github.io/tools/
 
