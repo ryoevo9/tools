@@ -24,6 +24,25 @@
             "Assets\\SameView": "43f8e46aaf2560d41b4dd35f05624ad6"
           },
           "zipSHA256": "9d8d630fffef4893e0504b54f52bd37c74b7b990cc162393e84c855c7976d47f"
+        },
+        "1.0.0": {
+          "name": "com.ryoevo9.sameview",
+          "displayName": "SameView",
+          "version": "1.0.0",
+          "unity": "2022.3",
+          "description": "Use the same viewport navigation in Unity and Blender. Pick Unity, Blender or VRoid style once; both apps follow. Models sent from Blender with one button are imported here. Editor only.",
+          "author": {
+            "name": "ryoevo9",
+            "url": "https://github.com/ryoevo9"
+          },
+          "license": "SEE LICENSE IN LICENSE.txt",
+          "url": "https://ryoevo9.github.io/tools/vpm/com.ryoevo9.sameview-1.0.0.zip",
+          "changelogUrl": "https://github.com/ryoevo9/tools/blob/main/CHANGELOG.md",
+          "vpmDependencies": {},
+          "legacyFolders": {
+            "Assets\\SameView": "43f8e46aaf2560d41b4dd35f05624ad6"
+          },
+          "zipSHA256": "d04d959f74d69d2054bc17d3a5cabab28d384e611dadcb681f76f5b4621000c2"
         }
       }
     }
