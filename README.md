@@ -1,4 +1,4 @@
-# ryoevo9 tools
+# ryo9 tools
 
 VRChat 制作のための道具の配布所。VCC と Blender に下の URL を一度だけ足すと、
 全部のツールと更新がここから届きます。

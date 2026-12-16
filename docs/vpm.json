@@ -1,7 +1,7 @@
 {
-  "name": "ryoevo9 tools",
+  "name": "ryo9 tools",
   "id": "com.ryoevo9.vpm",
-  "author": "ryoevo9",
+  "author": "ryo9",
   "url": "https://ryoevo9.github.io/tools/vpm.json",
   "packages": {
     "com.ryoevo9.sameview": {

@@ -4,5 +4,5 @@
 - First release. Unity (proprietary, DLL) and Blender (GPL) share one viewport-navigation style: Unity, Blender or VRoid.
 - VRoid style: Unity and Blender navigate like VRoid Studio (right drag orbit, Shift or Space + left drag pan, middle drag pan, wheel zoom).
 - The switch button opens a small menu with the three styles (Unity / Blender / VRoid).
-- Easy Setup remembers the Unity projects and Blender it installed into, and offers them first next time (also for other ryoevo9 tools).
+- Easy Setup remembers the Unity projects and Blender it installed into, and offers them first next time (also for other ryo9 tools).
 - Blender tooltips follow the UI language (Japanese / English).
