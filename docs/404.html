@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>ページが見つかりません</title>
+<script>
+// a mistyped address of the Pico page (Pico, pico。, pcio, picotry ...) goes to the right one
+var last=decodeURIComponent((location.pathname.split('/').filter(Boolean)[1]||'').replace(/%(?![0-9A-Fa-f]{2})/g,'%25')).normalize('NFKC').toLowerCase().replace(/[^a-z]/g,'');
+if(location.pathname.slice(0,7)==='/tools/'&&(/^(pi|pc|pk)[a-z]{0,8}$/.test(last)))location.replace('/tools/pico/');
+</script>
+<style>
+body{margin:0;background:#f7f2e7;color:#1f2f4f;font:18px/1.8 "Yu Gothic UI","Hiragino Sans",sans-serif}
+main{max-width:620px;margin:0 auto;padding:56px 24px}
+h1{font-size:28px;margin:0 0 12px}
+a{display:block;text-align:center;font-weight:700;font-size:20px;padding:18px;border-radius:10px;text-decoration:none;margin:18px 0;border:2px solid #1f2f4f;color:#1f2f4f}
+a.b{background:#1f2f4f;color:#fff}
+</style></head><body><main>
+<h1>このページは見つかりません</h1>
+<p>住所が少し違うようです。行きたい方を押してください。</p>
+<a class="b" href="/tools/pico/">Pico の試し</a>
+<a href="/tools/">道具の一覧</a>
+</main></body></html>
